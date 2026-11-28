@@ -1,5 +1,5 @@
 {
-  "content_hash": "ef3944e746cbb74ac9a31d5985f85990bcc4931d56e5fad8d80180c16a7994d9",
+  "content_hash": "9deb91e228d3d7c833b92672b47ce4dc2afc78fa4a018cfb80572ce304405a69",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-11-28T02:41:24.748Z",
+  "generated_at": "2026-11-28T18:42:02.633Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -16778,7 +16778,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Waller",
       "number": 88,
       "player_id": "2505",
@@ -19674,7 +19674,7 @@
       ],
       "first_name": "Tetairoa",
       "full_name": "Tetairoa McMillan",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "McMillan",
       "number": 4,
       "player_id": "12526",
