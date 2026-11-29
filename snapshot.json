@@ -1,5 +1,5 @@
 {
-  "content_hash": "9deb91e228d3d7c833b92672b47ce4dc2afc78fa4a018cfb80572ce304405a69",
+  "content_hash": "6dca4f684fd4f20bed1ff4e5f44eea9076a21c5e181cff34394f3271aa73d6fb",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-11-28T18:42:02.633Z",
+  "generated_at": "2026-11-29T00:02:21.667Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -17290,12 +17290,12 @@
       ],
       "first_name": "A.J.",
       "full_name": "A.J. Brown",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Brown",
       "number": 1,
       "player_id": "5859",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "team": "NE",
       "years_exp": 7
     },
