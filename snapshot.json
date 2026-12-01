@@ -1,5 +1,5 @@
 {
-  "content_hash": "759af667b880ee79535662e258b762fa5c1c9a5e339534bea9cfa2ce24cfe963",
+  "content_hash": "f3f0d5fa2d1e51c39842ec6819e3d87c9d2e8419fb46f2b9470211a5d92d1ca5",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-11-30T14:29:54.282Z",
+  "generated_at": "2026-12-01T04:53:52.785Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -11895,7 +11895,7 @@
           "HOU"
         ],
         "players_points": {
-          "4037": 0,
+          "4037": 8.9,
           "4993": 2.1,
           "5967": 14.2,
           "6650": 0,
@@ -11964,22 +11964,22 @@
         "players_points": {
           "421": 3.6,
           "2216": 5.9,
-          "2505": 0,
+          "2505": 2.4,
           "4881": 0,
           "5022": 1.9,
           "7525": 43,
           "7564": 2.5,
           "9758": 24.54,
-          "11646": 0,
+          "11646": 28.2,
           "12185": 14,
           "12507": 19.9,
-          "12526": 0,
+          "12526": 13.7,
           "12527": 13.8,
           "13301": 7.2,
-          "CAR": 0,
+          "CAR": 10,
           "CLE": 9
         },
-        "points": 134.54,
+        "points": 148.24,
         "roster_id": 2,
         "starters": [
           "9758",
@@ -11997,7 +11997,7 @@
           24.54,
           13.8,
           19.9,
-          0,
+          13.7,
           2.5,
           1.9,
           5.9,
@@ -12167,19 +12167,19 @@
           "5947": 12,
           "6427": 0,
           "7042": 11,
-          "7594": 0,
+          "7594": 44,
           "8137": 11.7,
           "8408": 13.5,
           "9221": 48.2,
           "11566": 7.1,
-          "11584": 0,
+          "11584": 29.7,
           "12506": 10.9,
-          "12514": 0,
+          "12514": 20.4,
           "13287": 0,
           "BUF": 6,
           "DEN": 9
         },
-        "points": 116.5,
+        "points": 190.2,
         "roster_id": 5,
         "starters": [
           "11566",
@@ -12195,12 +12195,12 @@
         ],
         "starters_points": [
           7.1,
-          0,
+          44,
           48.2,
           11.7,
           12,
           4,
-          0,
+          29.7,
           13.5,
           11,
           9
@@ -12377,9 +12377,9 @@
           "13279": 22.1,
           "13346": 0,
           "13414": 0.6,
-          "TB": 0
+          "TB": -5
         },
-        "points": 121.04,
+        "points": 116.04,
         "roster_id": 8,
         "starters": [
           "4984",
@@ -12403,7 +12403,7 @@
           7.5,
           3.4,
           10,
-          0
+          -5
         ]
       },
       {
@@ -12500,7 +12500,7 @@
           "4199": 14,
           "6770": 19.14,
           "6794": 15.4,
-          "7567": 0,
+          "7567": 6.3,
           "7600": 1.1,
           "8144": 19.9,
           "8151": 0,
@@ -17818,7 +17818,7 @@
       ],
       "first_name": "Kenny",
       "full_name": "Kenny Gainwell",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Gainwell",
       "number": 1,
       "player_id": "7567",
@@ -18010,13 +18010,13 @@
       ],
       "first_name": "Dameon",
       "full_name": "Dameon Pierce",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pierce",
       "number": 39,
       "player_id": "8129",
       "position": "RB",
-      "status": "Inactive",
-      "team": null,
+      "status": "Active",
+      "team": "CHI",
       "years_exp": 4
     },
     "8130": {
@@ -18202,7 +18202,7 @@
       ],
       "first_name": "Kyren",
       "full_name": "Kyren Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "number": 23,
       "player_id": "8150",
@@ -18848,7 +18848,7 @@
       "player_id": "11439",
       "position": "RB",
       "status": "Active",
-      "team": null,
+      "team": "LAC",
       "years_exp": 3
     },
     "11533": {
