@@ -1,5 +1,5 @@
 {
-  "content_hash": "ede62291925e78bcddad96933994cf901712a41e71dd220c22a539c2b4d84ee3",
+  "content_hash": "5f060a9e3b16c0959e484403d37ea70d64883216a7516489a25faa40e029dc88",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-04T10:07:16.925Z",
+  "generated_at": "2026-12-04T19:03:45.552Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -16806,7 +16806,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Waller",
       "number": 88,
       "player_id": "2505",
@@ -18022,7 +18022,7 @@
       ],
       "first_name": "Zonovan",
       "full_name": "Zonovan Knight",
-      "injury_status": "Doubtful",
+      "injury_status": "Out",
       "last_name": "Knight",
       "number": 20,
       "player_id": "8122",
@@ -19847,7 +19847,7 @@
       ],
       "first_name": "Chimere",
       "full_name": "Chimere Dike",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Dike",
       "number": 17,
       "player_id": "12540",
