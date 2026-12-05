@@ -1,5 +1,5 @@
 {
-  "content_hash": "f5ffbdd02613828b1d20c67d509c8b1b573477fbc6120391229fde5e9230014a",
+  "content_hash": "09d6af8836fb912a919320baca2c6d63905489fa160252bd38fe75408ad907a5",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-05T01:47:32.112Z",
+  "generated_at": "2026-12-05T18:39:18.833Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -18011,7 +18011,7 @@
       "number": 87,
       "player_id": "8121",
       "position": "WR",
-      "status": "Inactive",
+      "status": "Active",
       "team": "NE",
       "years_exp": 4
     },
@@ -19606,7 +19606,7 @@
       ],
       "first_name": "Harold",
       "full_name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Fannin Jr.",
       "number": 44,
       "player_id": "12506",
