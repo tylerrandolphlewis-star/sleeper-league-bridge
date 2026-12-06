@@ -1,5 +1,5 @@
 {
-  "content_hash": "09d6af8836fb912a919320baca2c6d63905489fa160252bd38fe75408ad907a5",
+  "content_hash": "a3bb27f2a059400408742a8fa12cd85cd7df03c7f8837f3e690740b299356030",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-05T18:39:18.833Z",
+  "generated_at": "2026-12-06T00:34:31.549Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -17974,7 +17974,7 @@
       ],
       "first_name": "Jake",
       "full_name": "Jake Ferguson",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Ferguson",
       "number": 87,
       "player_id": "8110",
@@ -18006,7 +18006,7 @@
       ],
       "first_name": "Romeo",
       "full_name": "Romeo Doubs",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Doubs",
       "number": 87,
       "player_id": "8121",
@@ -18326,7 +18326,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Purdy",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Purdy",
       "number": 13,
       "player_id": "8183",
@@ -19494,12 +19494,12 @@
       ],
       "first_name": "RJ",
       "full_name": "RJ Harvey",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Harvey",
       "number": 12,
       "player_id": "12489",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "DEN",
       "years_exp": 1
     },
@@ -19847,12 +19847,12 @@
       ],
       "first_name": "Chimere",
       "full_name": "Chimere Dike",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Dike",
       "number": 17,
       "player_id": "12540",
       "position": "WR",
-      "status": "Active",
+      "status": "Inactive",
       "team": "TEN",
       "years_exp": 1
     },
@@ -19991,7 +19991,7 @@
       ],
       "first_name": "Jadarian",
       "full_name": "Jadarian Price",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Price",
       "number": 8,
       "player_id": "13286",
@@ -20161,7 +20161,7 @@
       "years_exp": 0
     },
     "13346": {
-      "age": 22,
+      "age": 23,
       "fantasy_positions": [
         "WR"
       ],
