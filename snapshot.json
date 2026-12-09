@@ -1,5 +1,5 @@
 {
-  "content_hash": "b53d1a016c25fd691756fc8da00fcbc9237deeb06cd040d3469b797dfffbb8cc",
+  "content_hash": "771c983ad90ab6ae591ca5769a90560219502614391d1f959f744b006c51051e",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-08T16:17:33.049Z",
+  "generated_at": "2026-12-09T01:55:52.500Z",
   "league": {
     "avatar": null,
     "bracket_id": null,
@@ -4250,9 +4250,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1435315659054522368",
+    "last_message_id": "1436066814579703808",
     "last_message_text_map": null,
-    "last_message_time": 1796568429296,
+    "last_message_time": 1796747518728,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389357903374188544",
@@ -4428,7 +4428,7 @@
       "disable_adds": 0,
       "disable_trades": 0,
       "draft_rounds": 3,
-      "last_report": 12,
+      "last_report": 13,
       "last_scored_leg": 13,
       "league_average_match": 0,
       "leg": 13,
@@ -13258,14 +13258,14 @@
         "points": 0,
         "roster_id": 1,
         "starters": [
-          "7523",
+          "12522",
           "8138",
           "5967",
           "7569",
           "10229",
           "12518",
           "11586",
-          "12495",
+          "9500",
           "11786",
           "CIN"
         ],
@@ -13930,14 +13930,14 @@
         "points": 0,
         "roster_id": 1,
         "starters": [
-          "7523",
+          "12522",
           "8138",
           "5967",
           "7569",
           "10229",
           "12518",
           "11586",
-          "12495",
+          "9500",
           "11786",
           "CIN"
         ],
@@ -14602,14 +14602,14 @@
         "points": 0,
         "roster_id": 1,
         "starters": [
-          "7523",
+          "12522",
           "8138",
           "5967",
           "7569",
           "10229",
           "12518",
           "11586",
-          "12495",
+          "9500",
           "11786",
           "CIN"
         ],
@@ -15274,14 +15274,14 @@
         "points": 0,
         "roster_id": 1,
         "starters": [
-          "7523",
+          "12522",
           "8138",
           "5967",
           "7569",
           "10229",
           "12518",
           "11586",
-          "12495",
+          "9500",
           "11786",
           "CIN"
         ],
@@ -15946,14 +15946,14 @@
         "points": 0,
         "roster_id": 1,
         "starters": [
-          "7523",
+          "12522",
           "8138",
           "5967",
           "7569",
           "10229",
           "12518",
           "11586",
-          "12495",
+          "9500",
           "11786",
           "CIN"
         ],
@@ -17510,7 +17510,7 @@
       ],
       "first_name": "CeeDee",
       "full_name": "CeeDee Lamb",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Lamb",
       "number": 88,
       "player_id": "6786",
@@ -17894,7 +17894,7 @@
       ],
       "first_name": "Javonte",
       "full_name": "Javonte Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "number": 33,
       "player_id": "7588",
@@ -20241,7 +20241,7 @@
       "years_exp": 0
     },
     "13968": {
-      "age": 22,
+      "age": 23,
       "fantasy_positions": [
         "K"
       ],
@@ -20690,14 +20690,14 @@
         "wins": 7
       },
       "starters": [
-        "7523",
+        "12522",
         "8138",
         "5967",
         "7569",
         "10229",
         "12518",
         "11586",
-        "12495",
+        "9500",
         "11786",
         "CIN"
       ],
@@ -21305,14 +21305,14 @@
         "wins": 7
       },
       "starter_ids": [
-        "7523",
+        "12522",
         "8138",
         "5967",
         "7569",
         "10229",
         "12518",
         "11586",
-        "12495",
+        "9500",
         "11786",
         "CIN"
       ],
