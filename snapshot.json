@@ -1,5 +1,5 @@
 {
-  "content_hash": "1a86554d13457e3fbc8dbaf7769f86122c86fcd28f934dfa052512c0af018e85",
+  "content_hash": "2cacd24ed84e9a2ce4bf3cd7dcd0e375a39ae7bed8aefb989ca7bd7218dcc077",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-11T10:48:01.880Z",
+  "generated_at": "2026-12-12T03:46:29.480Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -4250,9 +4250,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1436499255719108608",
+    "last_message_id": "1437307193836699648",
     "last_message_text_map": null,
-    "last_message_time": 1796850620731,
+    "last_message_time": 1797043248188,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389357903374188544",
@@ -13422,11 +13422,11 @@
         "players": [
           "10232",
           "11604",
+          "12469",
           "12517",
           "12718",
           "13269",
           "13276",
-          "1479",
           "3198",
           "3294",
           "4035",
@@ -13439,7 +13439,6 @@
           "MIN"
         ],
         "players_points": {
-          "1479": 0,
           "3198": 0,
           "3294": 0,
           "4035": 0,
@@ -13451,6 +13450,7 @@
           "8148": 0,
           "10232": 0,
           "11604": 0,
+          "12469": 0,
           "12517": 0,
           "12718": 0,
           "13269": 0,
@@ -14096,11 +14096,11 @@
         "players": [
           "10232",
           "11604",
+          "12469",
           "12517",
           "12718",
           "13269",
           "13276",
-          "1479",
           "3198",
           "3294",
           "4035",
@@ -14113,7 +14113,6 @@
           "MIN"
         ],
         "players_points": {
-          "1479": 0,
           "3198": 0,
           "3294": 0,
           "4035": 0,
@@ -14125,6 +14124,7 @@
           "8148": 0,
           "10232": 0,
           "11604": 0,
+          "12469": 0,
           "12517": 0,
           "12718": 0,
           "13269": 0,
@@ -14770,11 +14770,11 @@
         "players": [
           "10232",
           "11604",
+          "12469",
           "12517",
           "12718",
           "13269",
           "13276",
-          "1479",
           "3198",
           "3294",
           "4035",
@@ -14787,7 +14787,6 @@
           "MIN"
         ],
         "players_points": {
-          "1479": 0,
           "3198": 0,
           "3294": 0,
           "4035": 0,
@@ -14799,6 +14798,7 @@
           "8148": 0,
           "10232": 0,
           "11604": 0,
+          "12469": 0,
           "12517": 0,
           "12718": 0,
           "13269": 0,
@@ -15444,11 +15444,11 @@
         "players": [
           "10232",
           "11604",
+          "12469",
           "12517",
           "12718",
           "13269",
           "13276",
-          "1479",
           "3198",
           "3294",
           "4035",
@@ -15461,7 +15461,6 @@
           "MIN"
         ],
         "players_points": {
-          "1479": 0,
           "3198": 0,
           "3294": 0,
           "4035": 0,
@@ -15473,6 +15472,7 @@
           "8148": 0,
           "10232": 0,
           "11604": 0,
+          "12469": 0,
           "12517": 0,
           "12718": 0,
           "13269": 0,
@@ -16118,11 +16118,11 @@
         "players": [
           "10232",
           "11604",
+          "12469",
           "12517",
           "12718",
           "13269",
           "13276",
-          "1479",
           "3198",
           "3294",
           "4035",
@@ -16135,7 +16135,6 @@
           "MIN"
         ],
         "players_points": {
-          "1479": 0,
           "3198": 0,
           "3294": 0,
           "4035": 0,
@@ -16147,6 +16146,7 @@
           "8148": 0,
           "10232": 0,
           "11604": 0,
+          "12469": 0,
           "12517": 0,
           "12718": 0,
           "13269": 0,
@@ -17248,7 +17248,7 @@
       ],
       "first_name": "Dallas",
       "full_name": "Dallas Goedert",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Goedert",
       "number": 88,
       "player_id": "5022",
@@ -17760,7 +17760,7 @@
       ],
       "first_name": "DeVonta",
       "full_name": "DeVonta Smith",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Smith",
       "number": 6,
       "player_id": "7525",
@@ -18256,7 +18256,7 @@
       ],
       "first_name": "Kyren",
       "full_name": "Kyren Williams",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Williams",
       "number": 23,
       "player_id": "8150",
@@ -18304,7 +18304,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Watson",
       "number": 9,
       "player_id": "8167",
@@ -18528,7 +18528,7 @@
       ],
       "first_name": "Darnell",
       "full_name": "Darnell Washington",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Washington",
       "number": 80,
       "player_id": "9479",
@@ -18912,7 +18912,7 @@
       ],
       "first_name": "Emanuel",
       "full_name": "Emanuel Wilson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Wilson",
       "number": 23,
       "player_id": "11435",
@@ -19280,7 +19280,7 @@
       ],
       "first_name": "Malik",
       "full_name": "Malik Nabers",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Nabers",
       "number": 1,
       "player_id": "11632",
@@ -19418,7 +19418,7 @@
       "years_exp": 2
     },
     "11834": {
-      "age": 28,
+      "age": 29,
       "fantasy_positions": [
         "WR"
       ],
@@ -19504,7 +19504,7 @@
       ],
       "first_name": "Cam",
       "full_name": "Cam Skattebo",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Skattebo",
       "number": 44,
       "player_id": "12481",
@@ -19600,7 +19600,7 @@
       ],
       "first_name": "Ollie",
       "full_name": "Ollie Gordon II",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Gordon II",
       "number": 0,
       "player_id": "12495",
@@ -19616,7 +19616,7 @@
       ],
       "first_name": "Matthew",
       "full_name": "Matthew Golden",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Golden",
       "number": 0,
       "player_id": "12501",
@@ -19632,7 +19632,7 @@
       ],
       "first_name": "Harold",
       "full_name": "Harold Fannin Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Fannin Jr.",
       "number": 44,
       "player_id": "12506",
@@ -19680,7 +19680,7 @@
       ],
       "first_name": "Quinshon",
       "full_name": "Quinshon Judkins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Judkins",
       "number": 10,
       "player_id": "12512",
@@ -19738,7 +19738,7 @@
       "years_exp": 1
     },
     "12519": {
-      "age": 22,
+      "age": 23,
       "fantasy_positions": [
         "WR"
       ],
@@ -20097,7 +20097,7 @@
       ],
       "first_name": "KC",
       "full_name": "KC Concepcion Jr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Concepcion Jr.",
       "number": 1,
       "player_id": "13298",
@@ -20193,7 +20193,7 @@
       ],
       "first_name": "Denzel",
       "full_name": "Denzel Boston",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Boston",
       "number": 12,
       "player_id": "13346",
@@ -20867,11 +20867,11 @@
       "players": [
         "10232",
         "11604",
+        "12469",
         "12517",
         "12718",
         "13269",
         "13276",
-        "1479",
         "3198",
         "3294",
         "4035",
@@ -21468,11 +21468,11 @@
       "player_ids": [
         "10232",
         "11604",
+        "12469",
         "12517",
         "12718",
         "13269",
         "13276",
-        "1479",
         "3198",
         "3294",
         "4035",
@@ -21948,6 +21948,31 @@
     }
   ],
   "transactions": [
+    {
+      "adds": {
+        "12469": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "created": 1797043248151,
+      "creator": "1263208624084226048",
+      "draft_picks": [],
+      "drops": {
+        "1479": 4
+      },
+      "leg": 14,
+      "metadata": null,
+      "roster_ids": [
+        4
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797043248151,
+      "transaction_id": "1437307193677328384",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "12489": 8
@@ -32753,6 +32778,31 @@
       }
     ],
     "14": [
+      {
+        "adds": {
+          "12469": 4
+        },
+        "consenter_ids": [
+          4
+        ],
+        "created": 1797043248151,
+        "creator": "1263208624084226048",
+        "draft_picks": [],
+        "drops": {
+          "1479": 4
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          4
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797043248151,
+        "transaction_id": "1437307193677328384",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "12489": 8
