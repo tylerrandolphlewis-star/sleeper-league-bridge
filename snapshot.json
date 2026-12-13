@@ -1,5 +1,5 @@
 {
-  "content_hash": "f2c7cdf397179aed0b35b781af1b623474868dba57ad8c09e35949aa4d251206",
+  "content_hash": "a77a8f811063eac2fd932169447eacdc989a7cac839c3aecae7d38e206b4a909",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-12T18:58:44.800Z",
+  "generated_at": "2026-12-13T07:53:52.690Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -13801,7 +13801,7 @@
           "9488",
           "3214",
           "9753",
-          "9487",
+          "12533",
           "11539",
           "JAX"
         ],
@@ -14475,7 +14475,7 @@
           "9488",
           "3214",
           "9753",
-          "9487",
+          "12533",
           "11539",
           "JAX"
         ],
@@ -15149,7 +15149,7 @@
           "9488",
           "3214",
           "9753",
-          "9487",
+          "12533",
           "11539",
           "JAX"
         ],
@@ -15823,7 +15823,7 @@
           "9488",
           "3214",
           "9753",
-          "9487",
+          "12533",
           "11539",
           "JAX"
         ],
@@ -16497,7 +16497,7 @@
           "9488",
           "3214",
           "9753",
-          "9487",
+          "12533",
           "11539",
           "JAX"
         ],
@@ -17408,7 +17408,7 @@
       ],
       "first_name": "Jakobi",
       "full_name": "Jakobi Meyers",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Meyers",
       "number": 3,
       "player_id": "5947",
@@ -18352,12 +18352,12 @@
       ],
       "first_name": "Isiah",
       "full_name": "Isiah Pacheco",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Pacheco",
       "number": 10,
       "player_id": "8205",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "DET",
       "years_exp": 4
     },
@@ -18480,12 +18480,12 @@
       ],
       "first_name": "Tank",
       "full_name": "Tank Bigsby",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "last_name": "Bigsby",
       "number": 8,
       "player_id": "9225",
       "position": "RB",
-      "status": "Inactive",
+      "status": "Active",
       "team": "PHI",
       "years_exp": 3
     },
@@ -18608,7 +18608,7 @@
       ],
       "first_name": "Parker",
       "full_name": "Parker Washington",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Washington",
       "number": 11,
       "player_id": "9487",
@@ -19146,7 +19146,7 @@
       "years_exp": 2
     },
     "11604": {
-      "age": 23,
+      "age": 24,
       "fantasy_positions": [
         "TE"
       ],
@@ -21214,7 +21214,7 @@
         "9488",
         "3214",
         "9753",
-        "9487",
+        "12533",
         "11539",
         "JAX"
       ],
@@ -21781,7 +21781,7 @@
         "9488",
         "3214",
         "9753",
-        "9487",
+        "12533",
         "11539",
         "JAX"
       ],
