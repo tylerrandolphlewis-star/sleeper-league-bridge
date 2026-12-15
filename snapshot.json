@@ -1,5 +1,5 @@
 {
-  "content_hash": "8d227f32b8fa0fc6c9e6c5d172d98b4f15607e4dd295a1c8967e38f117f493b8",
+  "content_hash": "ab2b2127716b1e89f8f8b8213db3c9e7159cbac043029e4cfb8b2c55511cdb6c",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-14T10:57:26.054Z",
+  "generated_at": "2026-12-15T08:20:48.911Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -4429,7 +4429,7 @@
       "disable_trades": 0,
       "draft_rounds": 3,
       "last_report": 13,
-      "last_scored_leg": 13,
+      "last_scored_leg": 14,
       "league_average_match": 0,
       "leg": 14,
       "max_keepers": 1,
@@ -13239,7 +13239,7 @@
         "players_points": {
           "4037": 0,
           "5967": 24.8,
-          "7523": 0,
+          "7523": 7.2,
           "7569": 15.3,
           "8138": 26.7,
           "8150": 3.5,
@@ -13249,13 +13249,13 @@
           "11586": 12.1,
           "11610": 0,
           "11729": 6.4,
-          "11786": 0,
+          "11786": 9,
           "12495": 0,
           "12518": 6.4,
           "12522": 21.54,
           "CHI": 0
         },
-        "points": 118.74,
+        "points": 127.74,
         "roster_id": 1,
         "starters": [
           "12522",
@@ -13278,7 +13278,7 @@
           6.4,
           12.1,
           6.4,
-          0,
+          9,
           0
         ]
       },
@@ -13378,18 +13378,18 @@
           "7547": 25.2,
           "8131": 19.6,
           "8205": 8.7,
-          "8228": 0,
+          "8228": 9.4,
           "9224": 21,
           "10219": 0,
           "11560": 16.88,
           "11792": 6,
-          "12490": 0,
+          "12490": 13.9,
           "12501": 25.4,
           "13345": 10.9,
           "KC": 5,
           "SEA": 19
         },
-        "points": 121.98,
+        "points": 145.28,
         "roster_id": 3,
         "starters": [
           "11560",
@@ -13406,12 +13406,12 @@
         "starters_points": [
           16.88,
           10.9,
-          0,
+          13.9,
           25.2,
           25.4,
           9.8,
           8.8,
-          0,
+          9.4,
           6,
           19
         ]
@@ -13508,7 +13508,7 @@
         "players_points": {
           "1166": 4.54,
           "5012": 1.9,
-          "5947": 0,
+          "5947": 23.8,
           "6427": 3.8,
           "7042": 2,
           "7594": 39.5,
@@ -13523,7 +13523,7 @@
           "BUF": -7,
           "DEN": 3
         },
-        "points": 105.36,
+        "points": 129.16,
         "roster_id": 5,
         "starters": [
           "11566",
@@ -13542,7 +13542,7 @@
           39.5,
           0,
           8.9,
-          0,
+          23.8,
           16.5,
           9.8,
           11,
@@ -13642,7 +13642,7 @@
           "3163": 25.84,
           "4034": 13.6,
           "4866": 6.1,
-          "5846": 0,
+          "5846": 12.1,
           "5892": 0,
           "6804": 29.28,
           "7526": 9.7,
@@ -13653,9 +13653,9 @@
           "11632": 13.6,
           "12474": 8.5,
           "13286": 0,
-          "PIT": 0
+          "PIT": 5
         },
-        "points": 126.84,
+        "points": 131.84,
         "roster_id": 7,
         "starters": [
           "3163",
@@ -13679,7 +13679,7 @@
           13.6,
           23,
           16,
-          0
+          5
         ]
       },
       {
@@ -13705,11 +13705,11 @@
           "TB"
         ],
         "players_points": {
-          "1945": 0,
+          "1945": 11,
           "2133": 0,
           "4984": 35.14,
           "6786": 0,
-          "7021": 0,
+          "7021": 4.5,
           "7553": 6.8,
           "7588": 0,
           "8183": 19.48,
@@ -13723,7 +13723,7 @@
           "13346": 3.2,
           "TB": 11
         },
-        "points": 144.44,
+        "points": 155.44,
         "roster_id": 8,
         "starters": [
           "4984",
@@ -13746,7 +13746,7 @@
           6.8,
           3.2,
           19.7,
-          0,
+          11,
           11
         ]
       },
@@ -13788,7 +13788,7 @@
           "11539": 9,
           "12481": 6.2,
           "12533": 14.4,
-          "JAX": 0,
+          "JAX": 11,
           "LAR": 1
         },
         "points": 166.18,
@@ -13846,7 +13846,7 @@
           "6770": 14.68,
           "6794": 15.3,
           "7567": 0,
-          "7600": 0,
+          "7600": 9.2,
           "8144": 27.6,
           "8151": 10.5,
           "8167": 16.8,
@@ -14001,7 +14001,7 @@
         "roster_id": 2,
         "starters": [
           "9758",
-          "4147",
+          "12527",
           "12507",
           "12526",
           "7564",
@@ -14072,8 +14072,8 @@
           "7547",
           "12501",
           "5844",
-          "2449",
-          "8228",
+          "8131",
+          "9224",
           "11792",
           "SEA"
         ],
@@ -16588,13 +16588,13 @@
     "display_week": 14,
     "league_create_season": "2027",
     "league_season": "2026",
-    "leg": 14,
+    "leg": 15,
     "previous_season": "2025",
     "season": "2026",
     "season_has_scores": true,
     "season_start_date": "2026-09-09",
     "season_type": "regular",
-    "week": 14
+    "week": 15
   },
   "players": {
     "0": {
@@ -16768,7 +16768,7 @@
       ],
       "first_name": "Mike",
       "full_name": "Mike Evans",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Evans",
       "number": 5,
       "player_id": "2216",
@@ -17360,7 +17360,7 @@
       ],
       "first_name": "Deebo",
       "full_name": "Deebo Samuel Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Samuel Sr.",
       "number": 19,
       "player_id": "5872",
@@ -17696,7 +17696,7 @@
       ],
       "first_name": "Rico",
       "full_name": "Rico Dowdle",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Dowdle",
       "number": 13,
       "player_id": "7021",
@@ -17744,7 +17744,7 @@
       ],
       "first_name": "Trevor",
       "full_name": "Trevor Lawrence",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Lawrence",
       "number": 16,
       "player_id": "7523",
@@ -18816,7 +18816,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Rodriguez Jr.",
       "number": 24,
       "player_id": "10219",
@@ -19536,7 +19536,7 @@
       ],
       "first_name": "Bhayshul",
       "full_name": "Bhayshul Tuten",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Tuten",
       "number": 33,
       "player_id": "12490",
