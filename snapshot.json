@@ -1,5 +1,5 @@
 {
-  "content_hash": "8620684f33e86f1d2d3c97948b24a5b6ee259ab6045da682956a8d12bf19012b",
+  "content_hash": "474880d0705a574b28c0811fbca4a787fe66316c01b9890bd7c6f8b143e638ac",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-16T03:51:50.129Z",
+  "generated_at": "2026-12-16T15:08:08.428Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -4250,9 +4250,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1437307193836699648",
+    "last_message_id": "1438838294740750336",
     "last_message_text_map": null,
-    "last_message_time": 1797043248188,
+    "last_message_time": 1797408291090,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389357903374188544",
@@ -4431,7 +4431,7 @@
       "last_report": 13,
       "last_scored_leg": 14,
       "league_average_match": 0,
-      "leg": 14,
+      "leg": 15,
       "max_keepers": 1,
       "num_teams": 10,
       "offseason_adds": 0,
@@ -13890,7 +13890,7 @@
     "15": [
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 3,
         "players": [
           "10229",
           "11586",
@@ -13958,7 +13958,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "11646",
           "12185",
@@ -14026,7 +14026,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 2,
         "players": [
           "10219",
           "11560",
@@ -14092,7 +14092,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 3,
         "players": [
           "10232",
           "11604",
@@ -14160,7 +14160,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 2,
         "players": [
           "11566",
           "11584",
@@ -14226,7 +14226,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "10859",
           "11576",
@@ -14292,7 +14292,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "11620",
           "11632",
@@ -14358,7 +14358,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "10213",
           "11783",
@@ -14426,7 +14426,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 1,
         "players": [
           "11539",
           "12481",
@@ -14494,7 +14494,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 1,
         "players": [
           "10236",
           "11563",
@@ -14512,7 +14512,7 @@
           "8151",
           "8167",
           "9997",
-          "CAR"
+          "GB"
         ],
         "players_points": {
           "3451": 0,
@@ -14531,7 +14531,7 @@
           "11635": 0,
           "12492": 0,
           "12512": 0,
-          "CAR": 0
+          "GB": 0
         },
         "points": 0,
         "roster_id": 10,
@@ -14545,7 +14545,7 @@
           "8167",
           "11635",
           "3451",
-          "CAR"
+          "0"
         ],
         "starters_points": [
           0,
@@ -14632,7 +14632,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "11646",
           "12185",
@@ -14900,7 +14900,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "10859",
           "11576",
@@ -14966,7 +14966,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "11620",
           "11632",
@@ -15032,7 +15032,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "10213",
           "11783",
@@ -15186,7 +15186,7 @@
           "8151",
           "8167",
           "9997",
-          "CAR"
+          "GB"
         ],
         "players_points": {
           "3451": 0,
@@ -15205,7 +15205,7 @@
           "11635": 0,
           "12492": 0,
           "12512": 0,
-          "CAR": 0
+          "GB": 0
         },
         "points": 0,
         "roster_id": 10,
@@ -15219,7 +15219,7 @@
           "8167",
           "11635",
           "3451",
-          "CAR"
+          "0"
         ],
         "starters_points": [
           0,
@@ -15860,7 +15860,7 @@
           "8151",
           "8167",
           "9997",
-          "CAR"
+          "GB"
         ],
         "players_points": {
           "3451": 0,
@@ -15879,7 +15879,7 @@
           "11635": 0,
           "12492": 0,
           "12512": 0,
-          "CAR": 0
+          "GB": 0
         },
         "points": 0,
         "roster_id": 10,
@@ -15893,7 +15893,7 @@
           "8167",
           "11635",
           "3451",
-          "CAR"
+          "0"
         ],
         "starters_points": [
           0,
@@ -16534,7 +16534,7 @@
           "8151",
           "8167",
           "9997",
-          "CAR"
+          "GB"
         ],
         "players_points": {
           "3451": 0,
@@ -16553,7 +16553,7 @@
           "11635": 0,
           "12492": 0,
           "12512": 0,
-          "CAR": 0
+          "GB": 0
         },
         "points": 0,
         "roster_id": 10,
@@ -16567,7 +16567,7 @@
           "8167",
           "11635",
           "3451",
-          "CAR"
+          "0"
         ],
         "starters_points": [
           0,
@@ -16585,7 +16585,7 @@
     ]
   },
   "nfl_state": {
-    "display_week": 14,
+    "display_week": 15,
     "league_create_season": "2027",
     "league_season": "2026",
     "leg": 15,
@@ -16816,7 +16816,7 @@
       ],
       "first_name": "Darren",
       "full_name": "Darren Waller",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Waller",
       "number": 88,
       "player_id": "2505",
@@ -16992,7 +16992,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Godwin Jr.",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Godwin Jr.",
       "number": 14,
       "player_id": "4037",
@@ -17072,7 +17072,7 @@
       ],
       "first_name": "Harrison",
       "full_name": "Harrison Butker",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Butker",
       "number": 7,
       "player_id": "4227",
@@ -17248,7 +17248,7 @@
       ],
       "first_name": "Dallas",
       "full_name": "Dallas Goedert",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Goedert",
       "number": 88,
       "player_id": "5022",
@@ -17536,7 +17536,7 @@
       ],
       "first_name": "D'Andre",
       "full_name": "D'Andre Swift",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Swift",
       "number": 4,
       "player_id": "6790",
@@ -17984,7 +17984,7 @@
       ],
       "first_name": "Jake",
       "full_name": "Jake Ferguson",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Ferguson",
       "number": 87,
       "player_id": "8110",
@@ -18032,7 +18032,7 @@
       ],
       "first_name": "Zonovan",
       "full_name": "Zonovan Knight",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Knight",
       "number": 20,
       "player_id": "8122",
@@ -18448,7 +18448,7 @@
       ],
       "first_name": "Jahmyr",
       "full_name": "Jahmyr Gibbs",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Gibbs",
       "number": 0,
       "player_id": "9221",
@@ -18608,7 +18608,7 @@
       ],
       "first_name": "Parker",
       "full_name": "Parker Washington",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Washington",
       "number": 11,
       "player_id": "9487",
@@ -18816,7 +18816,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Rodriguez Jr.",
       "number": 24,
       "player_id": "10219",
@@ -18928,7 +18928,7 @@
       ],
       "first_name": "Jaleel",
       "full_name": "Jaleel McLaughlin",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "McLaughlin",
       "number": 42,
       "player_id": "11439",
@@ -19088,7 +19088,7 @@
       ],
       "first_name": "MarShawn",
       "full_name": "MarShawn Lloyd",
-      "injury_status": "Out",
+      "injury_status": null,
       "last_name": "Lloyd",
       "number": 32,
       "player_id": "11581",
@@ -19120,7 +19120,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Irving",
       "number": 7,
       "player_id": "11584",
@@ -19360,7 +19360,7 @@
       ],
       "first_name": "Sione",
       "full_name": "Sione Vaki",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Vaki",
       "number": 33,
       "player_id": "11729",
@@ -19600,7 +19600,7 @@
       ],
       "first_name": "Ollie",
       "full_name": "Ollie Gordon II",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "last_name": "Gordon II",
       "number": 0,
       "player_id": "12495",
@@ -19680,7 +19680,7 @@
       ],
       "first_name": "Quinshon",
       "full_name": "Quinshon Judkins",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Judkins",
       "number": 10,
       "player_id": "12512",
@@ -20113,7 +20113,7 @@
       ],
       "first_name": "Antonio",
       "full_name": "Antonio Williams",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "number": 14,
       "player_id": "13301",
@@ -20193,7 +20193,7 @@
       ],
       "first_name": "Denzel",
       "full_name": "Denzel Boston",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "Boston",
       "number": 12,
       "player_id": "13346",
@@ -20241,7 +20241,7 @@
       ],
       "first_name": "Seth",
       "full_name": "Seth McGowan",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "last_name": "McGowan",
       "number": 20,
       "player_id": "13424",
@@ -20712,7 +20712,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 7
       },
       "starters": [
@@ -20835,7 +20835,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 9
       },
       "starters": [
@@ -21249,7 +21249,7 @@
         "8151",
         "8167",
         "9997",
-        "CAR"
+        "GB"
       ],
       "reserve": [
         "7567"
@@ -21266,7 +21266,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 8,
+        "waiver_position": 10,
         "wins": 11
       },
       "starters": [
@@ -21279,7 +21279,7 @@
         "8167",
         "11635",
         "3451",
-        "CAR"
+        "0"
       ],
       "taxi": null
     }
@@ -21330,7 +21330,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 7
       },
       "starter_ids": [
@@ -21439,7 +21439,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 9
       },
       "starter_ids": [
@@ -21805,7 +21805,7 @@
         "8151",
         "8167",
         "9997",
-        "CAR"
+        "GB"
       ],
       "reserve_ids": [
         "7567"
@@ -21822,7 +21822,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
-        "waiver_position": 8,
+        "waiver_position": 10,
         "wins": 11
       },
       "starter_ids": [
@@ -21835,7 +21835,7 @@
         "8167",
         "11635",
         "3451",
-        "CAR"
+        "0"
       ],
       "taxi_ids": [],
       "team_name": "Daejon Love Island"
@@ -21944,6 +21944,35 @@
     }
   ],
   "transactions": [
+    {
+      "adds": {
+        "GB": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "created": 1797383160759,
+      "creator": "871787288097632256",
+      "draft_picks": [],
+      "drops": {
+        "CAR": 10
+      },
+      "leg": 14,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        10
+      ],
+      "settings": {
+        "seq": 0
+      },
+      "status": "complete",
+      "status_updated": 1797408291059,
+      "transaction_id": "1438732890488705024",
+      "type": "waiver",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "12469": 4
@@ -32774,6 +32803,35 @@
       }
     ],
     "14": [
+      {
+        "adds": {
+          "GB": 10
+        },
+        "consenter_ids": [
+          10
+        ],
+        "created": 1797383160759,
+        "creator": "871787288097632256",
+        "draft_picks": [],
+        "drops": {
+          "CAR": 10
+        },
+        "leg": 14,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          10
+        ],
+        "settings": {
+          "seq": 0
+        },
+        "status": "complete",
+        "status_updated": 1797408291059,
+        "transaction_id": "1438732890488705024",
+        "type": "waiver",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "12469": 4
