@@ -1,5 +1,5 @@
 {
-  "content_hash": "63a60ede919f1b421843737bb27b32a5e56960542ab1e8a4e4886fed60b76f5e",
+  "content_hash": "132bf3541403e2dc8c5ae421df516f0459a27fbd2dd1475e3170cd52afeb449d",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-18T08:52:18.957Z",
+  "generated_at": "2026-12-18T20:11:47.816Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -16952,7 +16952,7 @@
       ],
       "first_name": "Alvin",
       "full_name": "Alvin Kamara",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Kamara",
       "number": 41,
       "player_id": "4035",
@@ -17480,7 +17480,7 @@
       ],
       "first_name": "Joe",
       "full_name": "Joe Burrow",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Burrow",
       "number": 9,
       "player_id": "6770",
@@ -17720,7 +17720,7 @@
       ],
       "first_name": "Trevor",
       "full_name": "Trevor Lawrence",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Lawrence",
       "number": 16,
       "player_id": "7523",
@@ -17816,7 +17816,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Pitts Sr.",
       "number": 8,
       "player_id": "7553",
@@ -18926,7 +18926,7 @@
       "player_id": "11439",
       "position": "RB",
       "status": "Active",
-      "team": "LAC",
+      "team": null,
       "years_exp": 3
     },
     "11533": {
@@ -19112,7 +19112,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Irving",
       "number": 7,
       "player_id": "11584",
@@ -19672,7 +19672,7 @@
       ],
       "first_name": "Quinshon",
       "full_name": "Quinshon Judkins",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Judkins",
       "number": 10,
       "player_id": "12512",
