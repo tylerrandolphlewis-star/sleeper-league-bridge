@@ -1,5 +1,5 @@
 {
-  "content_hash": "99803e59d7daa043fb4e66dd1c28cc192980aabe2bc5a5436d36b7df1c96f8b6",
+  "content_hash": "4ad3e930d9d9ec2eaccb30bb60c6a6c4f4e2c37926c3392f0e28be3fab722799",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-19T21:54:46.129Z",
+  "generated_at": "2026-12-20T00:32:23.278Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -13984,7 +13984,7 @@
           "2505": 0,
           "4147": 0,
           "4881": 0,
-          "7525": 0,
+          "7525": 17.7,
           "7564": 0,
           "8210": 0,
           "9758": 0,
@@ -13997,7 +13997,7 @@
           "13968": 0,
           "CLE": 0
         },
-        "points": 24.2,
+        "points": 41.9,
         "roster_id": 2,
         "starters": [
           "9758",
@@ -14019,7 +14019,7 @@
           0,
           0,
           15.6,
-          0,
+          17.7,
           0,
           0
         ]
@@ -14061,9 +14061,9 @@
           "12501": 0,
           "13345": 0,
           "KC": 0,
-          "SEA": 0
+          "SEA": 5
         },
-        "points": 0,
+        "points": 5,
         "roster_id": 3,
         "starters": [
           "11560",
@@ -14087,7 +14087,7 @@
           0,
           0,
           0,
-          0
+          5
         ]
       },
       {
@@ -14312,7 +14312,7 @@
           "1466": 0,
           "3163": 0,
           "4034": 28.2,
-          "4866": 0,
+          "4866": 7.6,
           "5846": 0,
           "6804": 0,
           "7526": 0,
@@ -14450,16 +14450,16 @@
           "8142": 0,
           "9228": 0,
           "9487": 0,
-          "9488": 0,
+          "9488": 17.5,
           "9506": 0,
-          "9753": 0,
+          "9753": 7.7,
           "11539": 0,
           "12481": 0,
           "12533": 0,
           "JAX": 0,
           "WAS": 0
         },
-        "points": 0,
+        "points": 25.2,
         "roster_id": 9,
         "starters": [
           "9228",
@@ -14476,9 +14476,9 @@
         "starters_points": [
           0,
           0,
+          7.7,
           0,
-          0,
-          0,
+          17.5,
           0,
           0,
           0,
@@ -17064,7 +17064,7 @@
       ],
       "first_name": "Saquon",
       "full_name": "Saquon Barkley",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Barkley",
       "number": 26,
       "player_id": "4866",
@@ -17736,7 +17736,7 @@
       ],
       "first_name": "DeVonta",
       "full_name": "DeVonta Smith",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Smith",
       "number": 6,
       "player_id": "7525",
@@ -18926,7 +18926,7 @@
       "player_id": "11439",
       "position": "RB",
       "status": "Active",
-      "team": null,
+      "team": "LAC",
       "years_exp": 3
     },
     "11533": {
@@ -19897,7 +19897,7 @@
       ],
       "first_name": "Tyler",
       "full_name": "Tyler Loop",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Loop",
       "number": 33,
       "player_id": "12711",
