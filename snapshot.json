@@ -1,5 +1,5 @@
 {
-  "content_hash": "025d17114085f0b94f89c7b755f3b8664bf149eca9efc736103351783504c4e8",
+  "content_hash": "5d363d6147b74b3910f8ece2fb5e256729240fb728095902895fa2634eba575e",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-21T09:42:52.014Z",
+  "generated_at": "2026-12-22T01:44:41.429Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -14060,7 +14060,7 @@
           "12490": 13.9,
           "12501": 8.4,
           "13345": 18.2,
-          "KC": 0,
+          "KC": 10,
           "SEA": 6
         },
         "points": 122.74,
@@ -14246,8 +14246,8 @@
           "SF"
         ],
         "players_points": {
-          "1264": 0,
-          "4046": 0,
+          "1264": 1,
+          "4046": 1.06,
           "5859": 0,
           "7543": 14.4,
           "8132": 6.4,
@@ -14263,7 +14263,7 @@
           "13298": 5.6,
           "SF": 10
         },
-        "points": 65.6,
+        "points": 67.66,
         "roster_id": 6,
         "starters": [
           "4046",
@@ -14278,7 +14278,7 @@
           "SF"
         ],
         "starters_points": [
-          0,
+          1.06,
           14.4,
           11.5,
           5.6,
@@ -14286,7 +14286,7 @@
           6.3,
           3.6,
           6.4,
-          0,
+          1,
           10
         ]
       },
@@ -14309,7 +14309,7 @@
           "PIT"
         ],
         "players_points": {
-          "1466": 0,
+          "1466": 3.9,
           "3163": 6.58,
           "4034": 28.2,
           "4866": 7.6,
@@ -14323,7 +14323,7 @@
           "12474": 4.6,
           "PIT": 10
         },
-        "points": 139.8,
+        "points": 143.7,
         "roster_id": 7,
         "starters": [
           "6804",
@@ -14343,7 +14343,7 @@
           4.6,
           15.2,
           21.4,
-          0,
+          3.9,
           10.4,
           12.7,
           10,
@@ -14444,7 +14444,7 @@
           "5119": 9,
           "5872": 9.5,
           "6790": 16.5,
-          "7611": 0,
+          "7611": 1,
           "8112": 0,
           "8130": 13.1,
           "8134": 25,
@@ -14516,7 +14516,7 @@
           "7567": 0,
           "7600": 9.4,
           "8144": 19.4,
-          "8151": 0,
+          "8151": 7.8,
           "8167": 17.6,
           "9997": 10.4,
           "10236": 1.6,
@@ -14527,7 +14527,7 @@
           "12512": 0,
           "GB": 10
         },
-        "points": 94.78,
+        "points": 102.58,
         "roster_id": 10,
         "starters": [
           "6770",
@@ -14543,7 +14543,7 @@
         ],
         "starters_points": [
           16.18,
-          0,
+          7.8,
           9.3,
           19.4,
           10.4,
@@ -17048,7 +17048,7 @@
       ],
       "first_name": "Harrison",
       "full_name": "Harrison Butker",
-      "injury_status": null,
+      "injury_status": "Out",
       "last_name": "Butker",
       "number": 7,
       "player_id": "4227",
@@ -18664,7 +18664,7 @@
       ],
       "first_name": "Tank",
       "full_name": "Tank Dell",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Dell",
       "number": 1,
       "player_id": "9502",
@@ -20281,12 +20281,12 @@
       ],
       "first_name": "Drew",
       "full_name": "Drew Stevens",
-      "injury_status": null,
+      "injury_status": "IR",
       "last_name": "Stevens",
       "number": 19,
       "player_id": "13968",
       "position": "K",
-      "status": "Active",
+      "status": "Inactive",
       "team": "WAS",
       "years_exp": 0
     },
