@@ -1,5 +1,5 @@
 {
-  "content_hash": "4799d423b81ff14f7e13f4cbea61979fd3af1b4175dd53f0cc3681150fe23989",
+  "content_hash": "fbadeaa1669646dd824ab4c30aec2840f5704a83ee982361b695a78e745e28cf",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-23T14:57:23.901Z",
+  "generated_at": "2026-12-23T20:28:14.054Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -17832,7 +17832,7 @@
       ],
       "first_name": "Kyle",
       "full_name": "Kyle Pitts Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Pitts Sr.",
       "number": 8,
       "player_id": "7553",
@@ -17976,12 +17976,12 @@
       ],
       "first_name": "Jake",
       "full_name": "Jake Ferguson",
-      "injury_status": "Questionable",
+      "injury_status": "IR",
       "last_name": "Ferguson",
       "number": 87,
       "player_id": "8110",
       "position": "TE",
-      "status": "Active",
+      "status": "Inactive",
       "team": "DAL",
       "years_exp": 4
     },
@@ -19128,7 +19128,7 @@
       ],
       "first_name": "Bucky",
       "full_name": "Bucky Irving",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "last_name": "Irving",
       "number": 7,
       "player_id": "11584",
@@ -19720,7 +19720,7 @@
       ],
       "first_name": "Colston",
       "full_name": "Colston Loveland",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Loveland",
       "number": 84,
       "player_id": "12517",
