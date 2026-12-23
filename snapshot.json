@@ -1,5 +1,5 @@
 {
-  "content_hash": "c0be0690df641358457e1642a81ef5883a98cee8b505be68aaae5beb4c0f3db2",
+  "content_hash": "b45835ce5c17af0c1fd44cb39a4781cbc8601d4132aaf71a69fb4f7478be07a8",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-22T21:02:48.634Z",
+  "generated_at": "2026-12-23T01:14:14.726Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -16776,7 +16776,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Diggs",
       "number": 3,
       "player_id": "2449",
@@ -17000,7 +17000,7 @@
       ],
       "first_name": "Samaje",
       "full_name": "Samaje Perine",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Perine",
       "number": 34,
       "player_id": "4147",
@@ -17016,7 +17016,7 @@
       ],
       "first_name": "Aaron",
       "full_name": "Aaron Jones Sr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Jones Sr.",
       "number": 33,
       "player_id": "4199",
@@ -17272,7 +17272,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Hockenson",
       "number": 87,
       "player_id": "5844",
@@ -18296,7 +18296,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Watson",
       "number": 9,
       "player_id": "8167",
@@ -20121,7 +20121,7 @@
       ],
       "first_name": "Antonio",
       "full_name": "Antonio Williams",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Williams",
       "number": 14,
       "player_id": "13301",
