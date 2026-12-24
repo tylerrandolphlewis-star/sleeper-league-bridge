@@ -1,5 +1,5 @@
 {
-  "content_hash": "f32b5ad9f717e99dbc0fd910aac0ef1fde44a6d07ca85a1b93847c4530ca63de",
+  "content_hash": "b999f7dac99497852fe714a72f5e4c407c3aa3534555b09369b0ec7f0401a230",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-24T06:45:45.771Z",
+  "generated_at": "2026-12-24T20:09:09.793Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -14868,7 +14868,7 @@
         "points": 0,
         "roster_id": 5,
         "starters": [
-          "11566",
+          "1166",
           "7594",
           "9221",
           "12514",
@@ -15536,7 +15536,7 @@
         "points": 0,
         "roster_id": 5,
         "starters": [
-          "11566",
+          "1166",
           "7594",
           "9221",
           "12514",
@@ -16204,7 +16204,7 @@
         "points": 0,
         "roster_id": 5,
         "starters": [
-          "11566",
+          "1166",
           "7594",
           "9221",
           "12514",
@@ -17320,7 +17320,7 @@
       ],
       "first_name": "Josh",
       "full_name": "Josh Jacobs",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Jacobs",
       "number": 8,
       "player_id": "5850",
@@ -17736,7 +17736,7 @@
       ],
       "first_name": "Trevor",
       "full_name": "Trevor Lawrence",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Lawrence",
       "number": 16,
       "player_id": "7523",
@@ -18296,7 +18296,7 @@
       ],
       "first_name": "Christian",
       "full_name": "Christian Watson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Watson",
       "number": 9,
       "player_id": "8167",
@@ -20009,7 +20009,7 @@
       ],
       "first_name": "Jordyn",
       "full_name": "Jordyn Tyson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Tyson",
       "number": 0,
       "player_id": "13281",
@@ -20966,7 +20966,7 @@
         "wins": 8
       },
       "starters": [
-        "11566",
+        "1166",
         "7594",
         "9221",
         "12514",
@@ -21557,7 +21557,7 @@
         "wins": 8
       },
       "starter_ids": [
-        "11566",
+        "1166",
         "7594",
         "9221",
         "12514",
