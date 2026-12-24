@@ -1,5 +1,5 @@
 {
-  "content_hash": "fbadeaa1669646dd824ab4c30aec2840f5704a83ee982361b695a78e745e28cf",
+  "content_hash": "33063d24095041bff752d258d267568c34f14c8ebbf88e96494b4d5f501f4287",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-23T20:28:14.054Z",
+  "generated_at": "2026-12-24T00:39:12.593Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -16722,7 +16722,7 @@
       "years_exp": 12
     },
     "2133": {
-      "age": 33,
+      "age": 34,
       "fantasy_positions": [
         "WR"
       ],
@@ -17064,12 +17064,12 @@
       ],
       "first_name": "Saquon",
       "full_name": "Saquon Barkley",
-      "injury_status": "Questionable",
+      "injury_status": "IR",
       "last_name": "Barkley",
       "number": 26,
       "player_id": "4866",
       "position": "RB",
-      "status": "Active",
+      "status": "Inactive",
       "team": "PHI",
       "years_exp": 8
     },
@@ -17272,7 +17272,7 @@
       ],
       "first_name": "T.J.",
       "full_name": "T.J. Hockenson",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Hockenson",
       "number": 87,
       "player_id": "5844",
@@ -17928,7 +17928,7 @@
       ],
       "first_name": "Pat",
       "full_name": "Pat Freiermuth",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Freiermuth",
       "number": 88,
       "player_id": "7600",
@@ -17944,7 +17944,7 @@
       ],
       "first_name": "Rhamondre",
       "full_name": "Rhamondre Stevenson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Stevenson",
       "number": 38,
       "player_id": "7611",
@@ -18552,7 +18552,7 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Mayer",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Mayer",
       "number": 87,
       "player_id": "9482",
@@ -18824,7 +18824,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Rodriguez Jr.",
       "number": 24,
       "player_id": "10219",
@@ -19080,7 +19080,7 @@
       ],
       "first_name": "Will",
       "full_name": "Will Shipley",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Shipley",
       "number": 28,
       "player_id": "11577",
@@ -19160,7 +19160,7 @@
       ],
       "first_name": "Brock",
       "full_name": "Brock Bowers",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Bowers",
       "number": 89,
       "player_id": "11604",
@@ -19544,7 +19544,7 @@
       ],
       "first_name": "Bhayshul",
       "full_name": "Bhayshul Tuten",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tuten",
       "number": 33,
       "player_id": "12490",
@@ -19833,7 +19833,7 @@
       ],
       "first_name": "Travis",
       "full_name": "Travis Hunter",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Hunter",
       "number": 12,
       "player_id": "12530",
@@ -20009,7 +20009,7 @@
       ],
       "first_name": "Jordyn",
       "full_name": "Jordyn Tyson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Tyson",
       "number": 0,
       "player_id": "13281",
@@ -20105,7 +20105,7 @@
       ],
       "first_name": "KC",
       "full_name": "KC Concepcion Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Concepcion Jr.",
       "number": 1,
       "player_id": "13298",
