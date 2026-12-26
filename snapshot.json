@@ -1,5 +1,5 @@
 {
-  "content_hash": "16fa96adf2f71d10b024a151b9248710ef303b3cd9a5f07333eb1124091ebee6",
+  "content_hash": "ac396348b6bf9b8d3d878ef6e1e98f61e23ad55ef9f7ce92f76e5cf10b3a061f",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-26T10:13:04.241Z",
+  "generated_at": "2026-12-26T20:15:52.068Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -16696,7 +16696,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Boswell",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "last_name": "Boswell",
       "number": 9,
       "player_id": "1945",
@@ -17928,7 +17928,7 @@
       ],
       "first_name": "Pat",
       "full_name": "Pat Freiermuth",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Freiermuth",
       "number": 88,
       "player_id": "7600",
@@ -18488,7 +18488,7 @@
       ],
       "first_name": "Chase",
       "full_name": "Chase Brown",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "last_name": "Brown",
       "number": 30,
       "player_id": "9224",
