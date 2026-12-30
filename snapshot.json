@@ -1,5 +1,5 @@
 {
-  "content_hash": "2795f7aa3253f5791a7be698f2ebca5587c58ecbf7bf55267e0718e6069db9a9",
+  "content_hash": "fc6a377d51bd074bd1a6155c9caf565664123dbe82e4e26803660dd2c684405c",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-29T22:52:23.230Z",
+  "generated_at": "2026-12-30T03:16:28.507Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -15737,7 +15737,7 @@
           "10213",
           "7553",
           "12519",
-          "12534",
+          "13346",
           "6650",
           "TB"
         ],
@@ -16405,7 +16405,7 @@
           "10213",
           "7553",
           "12519",
-          "12534",
+          "13346",
           "6650",
           "TB"
         ],
@@ -16776,7 +16776,7 @@
       ],
       "first_name": "Stefon",
       "full_name": "Stefon Diggs",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Diggs",
       "number": 3,
       "player_id": "2449",
@@ -17722,7 +17722,7 @@
       "full_name": "Jauan Jennings",
       "injury_status": null,
       "last_name": "Jennings",
-      "number": 14,
+      "number": 89,
       "player_id": "7049",
       "position": "WR",
       "status": "Active",
@@ -18584,12 +18584,12 @@
       ],
       "first_name": "Michael",
       "full_name": "Michael Mayer",
-      "injury_status": "Out",
+      "injury_status": "IR",
       "last_name": "Mayer",
       "number": 87,
       "player_id": "9482",
       "position": "TE",
-      "status": "Active",
+      "status": "Inactive",
       "team": "LV",
       "years_exp": 3
     },
@@ -18856,7 +18856,7 @@
       ],
       "first_name": "Chris",
       "full_name": "Chris Rodriguez Jr.",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Rodriguez Jr.",
       "number": 24,
       "player_id": "10219",
@@ -21179,7 +21179,7 @@
         "10213",
         "7553",
         "12519",
-        "12534",
+        "13346",
         "6650",
         "TB"
       ],
@@ -21755,7 +21755,7 @@
         "10213",
         "7553",
         "12519",
-        "12534",
+        "13346",
         "6650",
         "TB"
       ],
