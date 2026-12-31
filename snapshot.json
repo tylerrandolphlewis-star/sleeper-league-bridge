@@ -1,5 +1,5 @@
 {
-  "content_hash": "7b090018e4deccda095744225b29a722f29520ce2fe6550176642349f842be5f",
+  "content_hash": "19b45f437a2980b1471002a649bcb10a5ab5fd0bf596696b120ea78dea9efbf9",
   "drafts": [
     {
       "draft": {
@@ -4237,7 +4237,7 @@
       "traded_picks": []
     }
   ],
-  "generated_at": "2026-12-30T23:45:50.473Z",
+  "generated_at": "2026-12-31T03:54:36.357Z",
   "league": {
     "avatar": null,
     "bracket_id": 1436276504869744600,
@@ -4250,9 +4250,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1443979208840732672",
+    "last_message_id": "1444165957139304448",
     "last_message_text_map": null,
-    "last_message_time": 1798633980526,
+    "last_message_time": 1798678504789,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389357903374188544",
@@ -15761,8 +15761,8 @@
           "11539",
           "11562",
           "12481",
+          "12524",
           "12533",
-          "5872",
           "6790",
           "7611",
           "8112",
@@ -15777,7 +15777,6 @@
           "DEN"
         ],
         "players_points": {
-          "5872": 0,
           "6790": 0,
           "7611": 0,
           "8112": 0,
@@ -15792,6 +15791,7 @@
           "11539": 0,
           "11562": 0,
           "12481": 0,
+          "12524": 0,
           "12533": 0,
           "DEN": 0
         },
@@ -15807,7 +15807,7 @@
           "9506",
           "9753",
           "11539",
-          "0"
+          "DEN"
         ],
         "starters_points": [
           0,
@@ -16429,8 +16429,8 @@
           "11539",
           "11562",
           "12481",
+          "12524",
           "12533",
-          "5872",
           "6790",
           "7611",
           "8112",
@@ -16445,7 +16445,6 @@
           "DEN"
         ],
         "players_points": {
-          "5872": 0,
           "6790": 0,
           "7611": 0,
           "8112": 0,
@@ -16460,6 +16459,7 @@
           "11539": 0,
           "11562": 0,
           "12481": 0,
+          "12524": 0,
           "12533": 0,
           "DEN": 0
         },
@@ -16475,7 +16475,7 @@
           "9506",
           "9753",
           "11539",
-          "0"
+          "DEN"
         ],
         "starters_points": [
           0,
@@ -18952,7 +18952,7 @@
       ],
       "first_name": "Emanuel",
       "full_name": "Emanuel Wilson",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "last_name": "Wilson",
       "number": 23,
       "player_id": "11435",
@@ -19823,6 +19823,22 @@
       "position": "QB",
       "status": "Active",
       "team": "TEN",
+      "years_exp": 1
+    },
+    "12524": {
+      "age": 24,
+      "fantasy_positions": [
+        "QB"
+      ],
+      "first_name": "Shedeur",
+      "full_name": "Shedeur Sanders",
+      "injury_status": null,
+      "last_name": "Sanders",
+      "number": 2,
+      "player_id": "12524",
+      "position": "QB",
+      "status": "Active",
+      "team": "CLE",
       "years_exp": 1
     },
     "12526": {
@@ -21224,8 +21240,8 @@
         "11539",
         "11562",
         "12481",
+        "12524",
         "12533",
-        "5872",
         "6790",
         "7611",
         "8112",
@@ -21267,7 +21283,7 @@
         "9506",
         "9753",
         "11539",
-        "0"
+        "DEN"
       ],
       "taxi": null
     },
@@ -21786,8 +21802,8 @@
         "11539",
         "11562",
         "12481",
+        "12524",
         "12533",
-        "5872",
         "6790",
         "7611",
         "8112",
@@ -21829,7 +21845,7 @@
         "9506",
         "9753",
         "11539",
-        "0"
+        "DEN"
       ],
       "taxi_ids": [],
       "team_name": "The Baklava Bombers"
@@ -21994,6 +22010,31 @@
     }
   ],
   "transactions": [
+    {
+      "adds": {
+        "12524": 9
+      },
+      "consenter_ids": [
+        9
+      ],
+      "created": 1798678504762,
+      "creator": "1132914565198532608",
+      "draft_picks": [],
+      "drops": {
+        "5872": 9
+      },
+      "leg": 17,
+      "metadata": null,
+      "roster_ids": [
+        9
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798678504762,
+      "transaction_id": "1444165957021892608",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "DEN": 9
@@ -34009,6 +34050,31 @@
     "17": [
       {
         "adds": {
+          "12524": 9
+        },
+        "consenter_ids": [
+          9
+        ],
+        "created": 1798678504762,
+        "creator": "1132914565198532608",
+        "draft_picks": [],
+        "drops": {
+          "5872": 9
+        },
+        "leg": 17,
+        "metadata": null,
+        "roster_ids": [
+          9
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798678504762,
+        "transaction_id": "1444165957021892608",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
           "DEN": 9
         },
         "consenter_ids": [
@@ -34161,8 +34227,18 @@
         "allow_pn": "on",
         "allow_sms": "on",
         "avatar": "https://sleepercdn.com/uploads/2dae68e3ebb7326f4bbe45eb8cadb952",
-        "mention_pn": "on",
-        "team_name": "Obi Wan Pierogi"
+        "league_report_pn": "off",
+        "mention_pn": "off",
+        "player_like_pn": "off",
+        "player_nickname_update": "off",
+        "team_name": "Obi Wan Pierogi",
+        "team_name_update": "off",
+        "trade_block_pn": "off",
+        "transaction_commissioner": "off",
+        "transaction_free_agent": "off",
+        "transaction_trade": "off",
+        "transaction_waiver": "off",
+        "user_message_pn": "off"
       },
       "settings": null,
       "user_id": "1001539774517235712"
